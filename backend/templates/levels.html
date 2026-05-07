@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Drug Levels</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Drug Level Analysis</h1>
+
+    <div class="level-card">
+
+        <label>Gene Expression</label>
+
+        <progress value="{{ drug['Gene Expression'] }}"
+                  max="10"></progress>
+
+        <p>{{ drug["Gene Expression"] }}</p>
+
+    </div>
+
+    <div class="level-card">
+
+        <label>Protein Level</label>
+
+        <progress value="{{ drug['Protein Level'] }}"
+                  max="10"></progress>
+
+        <p>{{ drug["Protein Level"] }}</p>
+
+    </div>
+
+    <div class="level-card">
+
+        <label>Metabolite Level</label>
+
+        <progress value="{{ drug['Metabolite Level'] }}"
+                  max="10"></progress>
+
+        <p>{{ drug["Metabolite Level"] }}</p>
+
+    </div>
+
+    <div class="level-card">
+
+        <label>Epigenetic Modification</label>
+
+        <progress value="{{ drug['Epigenetic Modification'] }}"
+                  max="10"></progress>
+
+        <p>{{ drug["Epigenetic Modification"] }}</p>
+
+    </div>
+
+    <a href="/patient">
+
+        <button>
+
+            Continue To Patient Analysis
+
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Dashboard</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Personalized Dashboard</h1>
+
+    <div class="info-card">
+
+        <h2>{{ drug["Drug Name"] }}</h2>
+
+        <p><strong>Age:</strong> {{ age }}</p>
+
+        <p><strong>Weight:</strong> {{ weight }} kg</p>
+
+        <p><strong>Disease:</strong> {{ disease }}</p>
+
+        <p><strong>Recommended Dosage:</strong> {{ dosage }} mg</p>
+
+        <p><strong>Accuracy:</strong> {{ accuracy }}%</p>
+
+        <p><strong>Risk Level:</strong> {{ risk }}</p>
+
+    </div>
+
+    <div class="info-card">
+
+        <canvas id="interactionChart"></canvas>
+
+    </div>
+
+</div>
+
+<script>
+
+new Chart(
+
+    document.getElementById('interactionChart'),
+
+    {
+
+        type:'radar',
+
+        data:{
+
+            labels:[
+
+                'Gene',
+                'Protein',
+                'Metabolite',
+                'Epigenetic',
+                'Interaction'
+
+            ],
+
+            datasets:[{
+
+                label:'Drug Analysis',
+
+                data: {{ interaction | tojson }},
+
+                backgroundColor:'rgba(0,255,200,0.3)',
+
+                borderColor:'#00ffcc'
+
+            }]
+
+        }
+
+    }
+
+);
+
+</script>
+
+</body>
+
+</html>

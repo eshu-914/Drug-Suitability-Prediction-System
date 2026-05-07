@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Drug Discovery</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <div class="card">
+
+        <h1>AI Drug Discovery System</h1>
+
+        <form action="/chemical" method="POST">
+
+            <select name="drug_name">
+
+                {% for drug in drugs %}
+
+                    <option value="{{ drug }}">
+
+                        {{ drug }}
+
+                    </option>
+
+                {% endfor %}
+
+            </select>
+
+            <button type="submit">
+
+                Predict Drug
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

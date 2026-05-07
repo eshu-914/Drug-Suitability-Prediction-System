@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Patient Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Patient Personalized Analysis</h1>
+
+    <form action="/graph" method="POST">
+
+        <input type="number"
+               name="age"
+               placeholder="Enter Age"
+               required>
+
+        <br><br>
+
+        <input type="number"
+               name="weight"
+               placeholder="Enter Weight (kg)"
+               required>
+
+        <br><br>
+
+        <select name="disease">
+
+            <option>Fever</option>
+
+            <option>Pain</option>
+
+            <option>Inflammation</option>
+
+            <option>Infection</option>
+
+            <option>Diabetes</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+
+            Generate AI Report
+
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>

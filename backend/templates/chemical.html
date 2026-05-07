@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Chemical Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Chemical Analysis</h1>
+
+    <div class="info-card">
+
+        <h2>{{ drug["Drug Name"] }}</h2>
+
+        <p>
+
+            <strong>Chemical Formula:</strong>
+
+            {{ drug["Chemical Formula"] }}
+
+        </p>
+
+        <p>
+
+            <strong>Target:</strong>
+
+            {{ drug["Target"] }}
+
+        </p>
+
+    </div>
+
+    <a href="/levels">
+
+        <button>
+
+            Analyze Levels
+
+        </button>
+
+    </a>
+
+</div>
+
+</body>
+
+</html>

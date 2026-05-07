@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Drug Warning</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="info-card">
+
+        <h1 style="color:red;">
+
+            AI Medical Warning
+
+        </h1>
+
+        <h2>
+
+            {{ drug }}
+
+        </h2>
+
+        <p>
+
+            Disease Selected:
+
+            <strong>{{ disease }}</strong>
+
+        </p>
+
+        <br>
+
+        <h3 style="color:yellow;">
+
+            {{ message }}
+
+        </h3>
+
+        <br>
+
+        <a href="/">
+
+            <button>
+
+                Choose Another Drug
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
